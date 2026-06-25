@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  account-manager:
+    build: .
+    container_name: account_manager_app
+    ports:
+      - "18080:8000"
+    volumes:
+      - ./my_accounts_data:/app/data
+    environment:
+      - APP_MASTER_PASSWORD=password
+      - DATABASE_URL=sqlite:////app/data/accounts.db
+    restart: always

@@ -1,0 +1,26 @@
+# Runtime data
+my_accounts_data/
+*.db
+*.sqlite
+*.sqlite3
+app.log
+*.log
+*.pid
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Node
+node_modules/
+dist/
+build/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
